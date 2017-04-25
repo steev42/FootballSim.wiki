@@ -10,7 +10,7 @@ Rather than selecting an exact play as in Madden, this is a simulator.  Instead,
 - In Motion [Yes/No]
 
 ## Play Type
-Rush [Sweep, Counter, Direct, Toss, End-Around, Draw]
-Pass [Shallow, Mid, Deep, Play Action]
-Field Goal
-Punt
+- Rush [Sweep, Counter, Direct, Toss, End-Around, Draw]
+- Pass [Shallow, Mid, Deep, Play Action]
+- Field Goal
+- Punt
