@@ -27,7 +27,7 @@ In certain situations (notably, punt and field goal), the option to ice the kick
 
 
 
-#Advanced
+# Advanced
 
 
 
