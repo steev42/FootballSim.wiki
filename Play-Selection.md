@@ -1,3 +1,36 @@
+## Offense
+Select from among the following options
+- Rush
+- Draw
+- QB Rush
+- QB Draw
+- Pass
+- Play Action Pass
+- Punt
+- Fake Punt Pass
+- Fake Punt Rush
+- Field Goal
+- Fake FG Pass
+- Fake FG Rush
+- Spike Ball
+- QB Kneel
+
+In addition, the offense has a toggle to use misdirection or not.  Offense also has a toggle to allow QB to override the play call if he sees the need.
+
+## Defense
+Defense selects number of rushers vs number of coverage.  Also selects primary type of coverage (zone/man).  With enough coverage personnel, top receivers will be double covered in man coverage.
+
+In certain situations (notably, punt and field goal), the option to ice the kicker is present.
+
+
+
+
+
+
+#Advanced
+
+
+
 Rather than selecting an exact play as in Madden, this is a simulator.  Instead, choose personnel and position; then  desired type of play.
 
 # Offense
