@@ -6,6 +6,7 @@ Brainstorming the needed player attributes
 - Stamina
 - Strength
 - Discipline [Avoid Penalty]
+- Pick Up Ball [Fumble, Punts, Etc.]
 
 **Ball Carriers**
 - Situational Awareness
